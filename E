@@ -1,0 +1,18 @@
+    #include<stdio.h>
+    void main()
+    { int n,d=0,r,rnumber=0,ognumber;
+        scanf("%d",&n);
+        ognumber=n;
+        while(n!=0)
+        {
+            r=n%10;
+            rnumber=rnumber*10 + r;
+            n=n/10;
+        }
+        n=ognumber;
+        if(ognumber==rnumber)
+        printf("The number is palindrome");
+    else
+    printf("Its not");
+    }
+
