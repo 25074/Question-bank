@@ -1,0 +1,21 @@
+#include<stdio.h>
+void main()
+{
+    char string[100], revstring[100];
+    int i,count=0;
+    scanf("%s",string);
+
+    for(i=0; string[i]!=0; i++)
+     count++;
+    printf("The length is %d\n",count);
+
+    for(i=0; i<=count;i++)
+    {
+        revstring[i]=string[count-1-i];
+    }
+    revstring[count]='\0';
+
+    printf("Reversed string is %s",revstring);
+
+
+}
