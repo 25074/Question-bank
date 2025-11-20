@@ -1,0 +1,31 @@
+#include<stdio.h>
+void main()
+{
+    char string[100], upper[100], lower[100];
+    int i,count=0;
+    scanf("%s",string);
+
+    for(i=0; string[i]!='\0'; i++)
+     count++;
+    printf("The length is %d\n",count);
+
+    for(i=0; string[i]!='\0'; i++)
+   {
+
+    if(string[i]>='a' && string[i]<='z')
+   {
+
+   upper[i]= string[i] -32;
+
+   }
+    else if(string[i]>='A' && string[i]<='Z')
+    {lower[i] = string[i] +32;
+
+    }
+   }
+   printf("Upper string = %s\n",upper);
+   printf("Lower string = %s\n",lower);
+
+
+
+}
