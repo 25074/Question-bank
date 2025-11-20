@@ -1,0 +1,13 @@
+#include<stdio.h>
+void main()
+{
+    int i,a[10];
+    for(i=0;i<=9;i++)
+    {scanf("%d",&a[i]);
+
+    if(a[i]>=18)
+    printf("ELIGIBLE\n");
+else
+printf("NE\n");
+    }
+}
